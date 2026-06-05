@@ -1,0 +1,11 @@
+<resources>
+    <!-- Base app theme. Compose handles the in-app colors; this just gives the
+         Activity a sane Material window with no action bar. -->
+    <style name="Theme.KinTouch" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#18191A</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Used only for CropImageActivity which needs an action bar for its save button. -->
+    <style name="Theme.KinTouch.Crop" parent="Theme.MaterialComponents.DayNight" />
+</resources>

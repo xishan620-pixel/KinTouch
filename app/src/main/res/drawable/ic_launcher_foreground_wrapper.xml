@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Wraps the foreground PNG with 18 dp padding on every side so the logo
+  sits inside the adaptive-icon safe zone (72 dp of 108 dp canvas).
+  Without this, the bottom of the heart and the figure arms are clipped
+  by circular / squircle launcher masks.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:left="28dp"
+        android:top="28dp"
+        android:right="28dp"
+        android:bottom="28dp"
+        android:drawable="@drawable/ic_launcher_foreground" />
+</layer-list>
